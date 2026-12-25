@@ -98,11 +98,11 @@ If all 800 students access CampusDrive simultaneously:
 | `DELETE` | `/api/files/:id` | JWT | Delete file & unreferenced objects, freeing quota immediately |
 
 ## 7. Important Links
-- **Live Frontend Demo (Vercel):** `<YOUR_VERCEL_URL>`
-- **Backend `/health` Endpoint (Render):** `<YOUR_RENDER_URL>/health`
+- **Live Frontend Demo (Vercel):** https://frontend-pi-lime-wc4icup80d.vercel.app
+- **Backend `/health` Endpoint (Render):** https://campusdrive-api-i4u2.onrender.com/health
 - **Public GitHub Repository:** https://github.com/Archit-1344/campusdrive
-- **Demo Video (2–3 min):** `<YOUR_VIDEO_URL>`
-- **Evaluator Test Login:** Email: `<TEST_EMAIL>` · Password: `<TEST_PASSWORD>`
+- **Demo Video (2–3 min):** `<ADD_YOUR_UNLISTED_YOUTUBE_OR_DRIVE_LINK>`
+- **Evaluator Test Login:** Email: `evaluator.277@abes.ac.in` · Password: `CampusDrive@2026`
 
 ## 8. Declaration
 This project is my own individual work built for Fundamental Cloud Computing (25VA302). I understand and can explain every file and design decision in this repository.
