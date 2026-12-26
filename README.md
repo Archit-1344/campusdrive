@@ -101,7 +101,7 @@ If all 800 students access CampusDrive simultaneously:
 - **Live Frontend Demo (Vercel):** https://frontend-pi-lime-wc4icup80d.vercel.app
 - **Backend `/health` Endpoint (Render):** https://campusdrive-api-i4u2.onrender.com/health
 - **Public GitHub Repository:** https://github.com/Archit-1344/campusdrive
-- **Demo Video (2–3 min):** `https://drive.google.com/file/d/1DrpKAEIW3WTodPFJdmazHkdhSiKXHj6H/view?usp=sharing`
+- **Demo Video (2–3 min):** https://drive.google.com/file/d/1DrpKAEIW3WTodPFJdmazHkdhSiKXHj6H/view?usp=sharing
 - **Evaluator Test Login:** Email: `evaluator.277@abes.ac.in` · Password: `CampusDrive@2026`
 
 ## 8. Declaration
